@@ -1,1 +1,1 @@
-Welcome to the mpds-ml-labs-wiki wiki!
+[Welcome to the mpds-ml-labs-wiki wiki!](https://github.com/aibolem/mpds-ml-labs-wiki/wiki/Home/)
